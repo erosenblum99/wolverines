@@ -1,0 +1,13 @@
+{
+  "name": "Algebra 1 Practice",
+  "short_name": "Algebra 1",
+  "description": "Practice set: solving linear equations.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f9fc",
+  "theme_color": "#ffffff",
+  "icons": [
+    { "src": "study-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "study-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
